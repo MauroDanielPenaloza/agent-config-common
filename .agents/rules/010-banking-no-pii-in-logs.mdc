@@ -1,0 +1,18 @@
+---
+description: Banking security — never log customer personal data (PII)
+alwaysApply: true
+---
+
+# No PII in Logs
+
+Banking projects must never expose customer personal data in application logs, error messages, or debug output.
+
+## PII you must never log
+
+- Full names, national IDs (DNI/NIF/CIF/passport), date of birth
+- IBAN, account numbers, card numbers, CVV/CVC
+- Email, phone, postal address
+- Biometric data
+- Any combination of fields that can identify a customer
+
+For required practices, examples, and agent behavior, read and follow @.agents/skills/banking-no-pii-in-logs/SKILL.md
