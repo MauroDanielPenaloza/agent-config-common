@@ -36,12 +36,12 @@ log.error("Failed to process transfer",
 ## Examples — React
 
 ```javascript
-// BAD
+// BAD (Malo)
 console.log("User logged in", user);
 console.error("Payment failed", { name: customer.name, iban: customer.iban });
-console.debug("Form submit", formData); // may contain email, DNI, address
+console.debug("Form submit", formData); // Debe contener email
 
-// GOOD
+// GOOD (Bueno)
 console.info("Payment completed", {
   customerId: customer.id,
   correlationId,
