@@ -23,7 +23,7 @@ description: >-
 log.info("Transfer for customer {} IBAN {}", customer.getName(), customer.getIban());
 log.error("Failed to process request: {}", requestBody);
 log.debug("Customer entity: {}", customer);
-
+EDITADO
 // GOOD
 log.info("Transfer completed",
     kv("customerId", customer.getId()),
