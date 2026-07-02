@@ -17,6 +17,7 @@ description: >-
 - Do not suggest `toString()` on domain entities that may contain PII unless those fields are explicitly excluded.
 
 ## Examples — Java
+EDITADO
 
 ```java
 // BAD
