@@ -19,7 +19,7 @@ description: >-
 ## Examples — Java
 
 ```java
-// BAD
+// MALO
 log.info("Transfer for customer {} IBAN {}", customer.getName(), customer.getIban());
 log.error("Failed to process request: {}", requestBody);
 log.debug("Customer entity: {}", customer);

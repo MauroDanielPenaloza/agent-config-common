@@ -6,7 +6,7 @@ alwaysApply: true
 # No PII in Logs
 
 Banking projects must never expose customer personal data in application logs, error messages, or debug output.
-
+REGLAS
 ## PII you must never log
 
 - Full names, national IDs (DNI/NIF/CIF/passport), date of birth
