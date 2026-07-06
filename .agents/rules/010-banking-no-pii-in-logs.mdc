@@ -9,6 +9,8 @@ Banking projects must never expose customer personal data in application logs, e
 
 ## PII you must never log
 
+RESTART
+
 - Full names, national IDs (DNI/NIF/CIF/passport), date of birth
 - IBAN, account numbers, card numbers, CVV/CVC
 - Email, phone, postal address
